@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tugas-rag-app
+    ports:
+      - "8501:8501"
+    environment:
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DATABASE_PATH: ${DATABASE_PATH:-database/finance.db}
+      FORCE_FALLBACK_EMBEDDINGS: ${FORCE_FALLBACK_EMBEDDINGS:-1}
+    volumes:
+      - ./database:/app/database
+      - ./vector_store:/app/vector_store
+      - ./logs:/app/logs
+      - ./data:/app/data:ro
+    restart: unless-stopped

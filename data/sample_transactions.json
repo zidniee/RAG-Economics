@@ -1,0 +1,31 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "type": "income",
+      "category": "Salary",
+      "amount": 5000000,
+      "description": "Monthly salary",
+      "date": "2024-01-01"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "type": "expense",
+      "category": "Food",
+      "amount": 150000,
+      "description": "Groceries",
+      "date": "2024-01-02"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "type": "expense",
+      "category": "Transportation",
+      "amount": 200000,
+      "description": "Fuel",
+      "date": "2024-01-03"
+    }
+  ]
+}
